@@ -1,0 +1,6 @@
+/Users/xianglin/Downloads/fastjson_rce/src/main/java/lab/fastjson/FastjsonRceLabApplication.java
+/Users/xianglin/Downloads/fastjson_rce/src/main/java/lab/fastjson/vuln/DemoRceGadget.java
+/Users/xianglin/Downloads/fastjson_rce/src/main/java/lab/fastjson/vuln/FileReadGadget.java
+/Users/xianglin/Downloads/fastjson_rce/src/main/java/lab/fastjson/vuln/HttpExfilGadget.java
+/Users/xianglin/Downloads/fastjson_rce/src/main/java/lab/fastjson/vuln/MockHttpServer.java
+/Users/xianglin/Downloads/fastjson_rce/src/main/java/lab/fastjson/web/ParseController.java

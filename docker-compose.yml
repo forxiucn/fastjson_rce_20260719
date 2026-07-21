@@ -1,0 +1,33 @@
+services:
+  fastjson-rce-lab:
+    build: .
+    image: local/fastjson-rce-lab:0.1.0
+    container_name: fastjson-rce-lab
+    ports:
+      - "127.0.0.1:18080:8080"
+    read_only: false
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:8080/actuator/health | grep -q UP"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+      start_period: 20s
+
+  # Mock HTTP Server — 用于演示 HTTP 协议数据外带攻击
+  mock-http-server:
+    image: eclipse-temurin:21-jre-alpine
+    container_name: mock-http-server
+    command: ["java", "-cp", "/app/classes", "lab.fastjson.vuln.MockHttpServer"]
+    environment:
+      MOCK_PORT: "9090"
+    ports:
+      - "127.0.0.1:9090:9090"
+    volumes:
+      - ./target/classes:/app/classes:ro
+    depends_on:
+      - fastjson-rce-lab
+    restart: "no"
