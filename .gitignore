@@ -4,6 +4,9 @@ target/
 *.jar
 *.war
 
+# Vendor / third-party source
+vendor/
+
 # IDE
 .idea/
 *.iml
