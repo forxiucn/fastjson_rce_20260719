@@ -1,6 +1,0 @@
-lab/fastjson/FastjsonRceLabApplication.class
-lab/fastjson/vuln/DemoRceGadget.class
-lab/fastjson/vuln/HttpExfilGadget.class
-lab/fastjson/vuln/MockHttpServer.class
-lab/fastjson/vuln/FileReadGadget.class
-lab/fastjson/web/ParseController.class

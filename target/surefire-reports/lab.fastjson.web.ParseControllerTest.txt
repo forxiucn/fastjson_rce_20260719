@@ -1,4 +1,0 @@
--------------------------------------------------------------------------------
-Test set: lab.fastjson.web.ParseControllerTest
--------------------------------------------------------------------------------
-Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.189 s -- in lab.fastjson.web.ParseControllerTest
